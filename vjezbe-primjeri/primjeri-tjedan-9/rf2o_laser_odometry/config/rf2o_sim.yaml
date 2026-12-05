@@ -1,0 +1,12 @@
+# rf2o laser odometry parameters for the F1TENTH simulator (docker).
+# Same as rf2o.yaml, except base_frame_id and publish_tf: the simulator
+# names the car ego_racecar/base_link and publishes its TF itself.
+/**:   # any node name, so it works with ros2 launch and ros2 run
+  ros__parameters:
+    laser_scan_topic: '/scan'
+    odom_topic: '/odom_rf2o'
+    publish_tf: false                # the simulator already publishes the car's TF
+    base_frame_id: 'ego_racecar/base_link'
+    odom_frame_id: 'odom'
+    init_pose_from_topic: ''         # '' = start at (0, 0, 0)
+    freq: 20.0                       # Hz
