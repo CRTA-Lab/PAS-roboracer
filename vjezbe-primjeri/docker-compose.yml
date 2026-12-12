@@ -3,7 +3,7 @@
 services:
   sim:
     container_name: roboracer-sim
-    image: ghcr.io/crta-lab/roboracer-simulator:latest
+    image: roboracer-simulator:tjedan10-test #ghcr.io/crta-lab/roboracer-simulator:latest
     platform: linux/amd64
     ports:
       # foxglove_bridge websocket (optional): ws://localhost:8765
